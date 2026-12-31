@@ -10,7 +10,7 @@ COPY . .
 RUN CGO_ENABLED=0 go build -o server-bin ./cmd/server
 
 # Runtime stage
-FROM alpine:3.21
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
